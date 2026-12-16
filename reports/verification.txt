@@ -1,0 +1,8 @@
+Python 3.13.5
+Pandas 2.2.3
+NumPy 2.3.5
+Matplotlib 3.10.8
+Core run: success
+Pytest: 5 passed
+Database snapshot test: SQLite only
+Streamlit and PostgreSQL runtime: not tested

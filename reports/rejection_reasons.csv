@@ -1,0 +1,10 @@
+dataset,reason,rows
+customers,exact_duplicate,10
+orders,exact_duplicate,100
+orders,missing_foreign_key,20
+orders,missing_or_invalid_date,65
+orders,missing_or_invalid_quantity,110
+orders,unmatched_customer,30
+orders,unmatched_or_invalid_product,445
+products,exact_duplicate,4
+products,missing_or_invalid_price,9

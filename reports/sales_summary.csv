@@ -1,0 +1,2 @@
+total_revenue_inr,valid_orders,unique_buyers,units_sold,average_order_value_inr,median_order_value_inr,quantity_iqr_flagged_orders,revenue_excluding_flagged_inr
+19890163.0,4230,490,8353,4702.17,1299.0,260,14918171.0

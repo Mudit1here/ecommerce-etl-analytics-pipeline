@@ -1,0 +1,4 @@
+dataset,raw_rows,accepted_rows,rejected_rows,rejected_pct
+customers,500,490,10,2.0
+products,100,87,13,13.0
+orders,5000,4230,770,15.4

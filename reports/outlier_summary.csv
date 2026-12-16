@@ -1,0 +1,4 @@
+dataset,column,lower_bound,upper_bound,flagged_rows
+customers,age,-5.5,94.5,0
+products,price,-1001.0,2999.0,5
+orders,quantity,-0.5,3.5,260

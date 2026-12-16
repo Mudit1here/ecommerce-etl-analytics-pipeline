@@ -1,0 +1,88 @@
+product_id,product_name,category,price
+P084,Business Essentials,Books,599.0
+P054,Body Lotion,Unknown,349.0
+P071,Fitness Bag,Sports,999.0
+P046,Curtains,Home & Kitchen,1299.0
+P045,Pressure Cooker,Home & Kitchen,2499.0
+P040,Bedsheet,Home & Kitchen,1199.0
+P023,Shorts,Clothing,699.0
+P081,Travel Guide,Books,399.0
+P011,Tablet,Electronics,15999.0
+P001,Laptop,Electronics,55000.0
+P019,Hoodie,Clothing,1299.0
+P031,Boots,Footwear,2999.0
+P074,Sql Guide,Books,499.0
+P034,Flip Flops,Footwear,299.0
+P091,Cap,Accessories,399.0
+P005,Smartphone,Electronics,18999.0
+P077,History Of India,Books,699.0
+P078,Cookbook,Books,499.0
+P013,T-Shirt,Clothing,599.0
+P056,Perfume,Beauty,1299.0
+P089,Belt,Unknown,499.0
+P043,Dinner Set,Home & Kitchen,1999.0
+P070,Tennis Ball Set,Sports,499.0
+P016,Kurta,Clothing,899.0
+P041,Storage Box,Home & Kitchen,599.0
+P024,Polo Shirt,Clothing,799.0
+P010,Webcam,Electronics,1899.0
+P073,Python Basics,Books,599.0
+P012,Charger,Electronics,699.0
+P048,Lunch Box,Home & Kitchen,599.0
+P086,Wallet,Accessories,599.0
+P029,Slippers,Footwear,399.0
+P094,Travel Pouch,Accessories,499.0
+P006,Power Bank,Electronics,1299.0
+P067,Resistance Band,Sports,499.0
+P066,Skipping Rope,Sports,299.0
+P036,Hiking Shoes,Unknown,3499.0
+P017,Jacket,Clothing,2499.0
+P050,Shampoo,Beauty,399.0
+P035,Ballet Flats,Footwear,999.0
+P008,Monitor,Electronics,12999.0
+P096,Keychain,Accessories,149.0
+P028,Formal Shoes,Footwear,2299.0
+P020,Socks,Clothing,199.0
+P026,Sandals,Footwear,799.0
+P063,Cricket Bat,Sports,1499.0
+P014,Jeans,Clothing,1499.0
+P025,Running Shoes,Footwear,2499.0
+P004,Keyboard,Electronics,1499.0
+P018,Dress,Clothing,1599.0
+P009,Speaker,Electronics,2499.0
+P079,Personal Finance,Books,599.0
+P007,Usb Cable,Electronics,299.0
+P065,Badminton Racket,Unknown,1199.0
+P037,Water Bottle,Home & Kitchen,499.0
+P090,Handbag,Accessories,1299.0
+P055,Hair Oil,Beauty,249.0
+P051,Sunscreen,Beauty,499.0
+P068,Gym Gloves,Sports,399.0
+P047,Towel Set,Home & Kitchen,799.0
+P069,Cycling Helmet,Sports,1499.0
+P062,Dumbbell Set,Sports,1999.0
+P080,Statistics Guide,Books,799.0
+P042,Electric Kettle,Home & Kitchen,1299.0
+P059,Soap Set,Beauty,299.0
+P049,Face Wash,Beauty,299.0
+P058,Conditioner,Beauty,449.0
+P076,Mystery Novel,Books,349.0
+P033,Loafers,Footwear,1599.0
+P060,Face Serum,Beauty,799.0
+P064,Football,Sports,699.0
+P085,Backpack,Accessories,1499.0
+P038,Frying Pan,Home & Kitchen,1099.0
+P030,Walking Shoes,Footwear,1799.0
+P002,Mouse,Electronics,799.0
+P053,Lip Balm,Beauty,199.0
+P003,Headphones,Electronics,1999.0
+P088,Sunglasses,Accessories,899.0
+P075,Data Analytics,Books,799.0
+P087,Watch,Accessories,1999.0
+P083,English Grammar,Books,349.0
+P021,Track Pants,Clothing,899.0
+P061,Yoga Mat,Sports,799.0
+P072,Swimming Goggles,Sports,599.0
+P015,Shirt,Clothing,999.0
+P093,Laptop Sleeve,Accessories,799.0
+P052,Moisturizer,Beauty,449.0

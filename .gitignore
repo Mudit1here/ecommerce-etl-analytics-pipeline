@@ -1,0 +1,16 @@
+# Virtual environment
+venv_ecomm/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Testing cache
+.pytest_cache/
+
+# Environment variables
+.env
+
+# VS Code settings
+.vscode/

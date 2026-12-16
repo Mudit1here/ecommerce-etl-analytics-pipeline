@@ -1,0 +1,14 @@
+dataset,column,rows,dtype,missing_count,missing_pct,unique_non_null,exact_duplicate_rows_in_dataset,duplicate_key_rows_in_dataset
+customers,customer_id,500,string,0,0.0,490,10,10
+customers,name,500,string,4,0.8,486,10,10
+customers,city,500,string,12,2.4,30,10,10
+customers,age,500,string,18,3.6,59,10,10
+products,product_id,100,string,0,0.0,96,4,4
+products,product_name,100,string,0,0.0,96,4,4
+products,category,100,string,4,4.0,18,4,4
+products,price,100,string,6,6.0,37,4,4
+orders,order_id,5000,string,0,0.0,4900,100,100
+orders,customer_id,5000,string,20,0.4,491,100,100
+orders,product_id,5000,string,0,0.0,97,100,100
+orders,quantity,5000,string,60,1.2,26,100,100
+orders,order_date,5000,string,40,0.8,367,100,100

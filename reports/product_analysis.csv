@@ -1,0 +1,88 @@
+product_id,product_name,category,units_sold,revenue,orders
+P001,Laptop,Electronics,116,6380000.0,60
+P005,Smartphone,Electronics,122,2317878.0,63
+P011,Tablet,Electronics,98,1567902.0,61
+P008,Monitor,Electronics,98,1273902.0,53
+P010,Webcam,Electronics,249,472851.0,70
+P006,Power Bank,Electronics,273,354627.0,57
+P046,Curtains,Home & Kitchen,243,315657.0,62
+P036,Hiking Shoes,Unknown,80,279920.0,55
+P045,Pressure Cooker,Home & Kitchen,112,279888.0,68
+P017,Jacket,Clothing,108,269892.0,64
+P009,Speaker,Electronics,105,262395.0,65
+P090,Handbag,Accessories,197,255903.0,39
+P069,Cycling Helmet,Sports,166,248834.0,29
+P003,Headphones,Electronics,101,201899.0,63
+P031,Boots,Footwear,66,197934.0,38
+P025,Running Shoes,Footwear,79,197421.0,40
+P043,Dinner Set,Home & Kitchen,94,187906.0,56
+P018,Dress,Clothing,115,183885.0,67
+P004,Keyboard,Electronics,120,179880.0,67
+P042,Electric Kettle,Home & Kitchen,137,177963.0,80
+P062,Dumbbell Set,Sports,83,165917.0,42
+P014,Jeans,Clothing,108,161892.0,61
+P060,Face Serum,Beauty,195,155805.0,48
+P028,Formal Shoes,Footwear,66,151734.0,43
+P012,Charger,Electronics,213,148887.0,77
+P019,Hoodie,Clothing,113,146787.0,66
+P088,Sunglasses,Accessories,145,130355.0,38
+P015,Shirt,Clothing,125,124875.0,73
+P087,Watch,Accessories,61,121939.0,33
+P030,Walking Shoes,Footwear,67,120533.0,37
+P038,Frying Pan,Home & Kitchen,106,116494.0,64
+P056,Perfume,Beauty,87,113013.0,52
+P040,Bedsheet,Home & Kitchen,94,112706.0,58
+P024,Polo Shirt,Clothing,133,106267.0,75
+P033,Loafers,Footwear,63,100737.0,38
+P021,Track Pants,Clothing,103,92597.0,68
+P016,Kurta,Clothing,103,92597.0,62
+P002,Mouse,Electronics,114,91086.0,70
+P063,Cricket Bat,Sports,59,88441.0,40
+P047,Towel Set,Home & Kitchen,110,87890.0,63
+P073,Python Basics,Books,142,85058.0,38
+P094,Travel Pouch,Accessories,165,82335.0,38
+P085,Backpack,Accessories,53,79447.0,35
+P013,T-Shirt,Clothing,114,68286.0,70
+P035,Ballet Flats,Footwear,68,67932.0,42
+P048,Lunch Box,Home & Kitchen,113,67687.0,63
+P065,Badminton Racket,Unknown,54,64746.0,32
+P093,Laptop Sleeve,Accessories,78,62322.0,35
+P023,Shorts,Clothing,85,59415.0,59
+P037,Water Bottle,Home & Kitchen,110,54890.0,66
+P075,Data Analytics,Books,68,54332.0,40
+P055,Hair Oil,Beauty,209,52041.0,49
+P061,Yoga Mat,Sports,65,51935.0,37
+P064,Football,Sports,72,50328.0,44
+P041,Storage Box,Home & Kitchen,82,49118.0,53
+P071,Fitness Bag,Sports,46,45954.0,30
+P026,Sandals,Footwear,57,45543.0,42
+P077,History Of India,Books,63,44037.0,39
+P086,Wallet,Accessories,73,43727.0,51
+P079,Personal Finance,Books,70,41930.0,45
+P080,Statistics Guide,Books,51,40749.0,33
+P072,Swimming Goggles,Sports,65,38935.0,43
+P051,Sunscreen,Beauty,75,37425.0,40
+P084,Business Essentials,Books,59,35341.0,34
+P052,Moisturizer,Beauty,77,34573.0,45
+P068,Gym Gloves,Sports,73,29127.0,40
+P078,Cookbook,Books,57,28443.0,36
+P007,Usb Cable,Electronics,92,27508.0,57
+P074,Sql Guide,Books,55,27445.0,36
+P091,Cap,Accessories,68,27132.0,43
+P029,Slippers,Footwear,67,26733.0,43
+P067,Resistance Band,Sports,53,26447.0,34
+P020,Socks,Clothing,125,24875.0,78
+P070,Tennis Ball Set,Sports,49,24451.0,33
+P058,Conditioner,Beauty,53,23797.0,30
+P089,Belt,Unknown,47,23453.0,29
+P076,Mystery Novel,Books,67,23383.0,38
+P049,Face Wash,Beauty,78,23322.0,51
+P066,Skipping Rope,Sports,77,23023.0,41
+P083,English Grammar,Books,64,22336.0,38
+P050,Shampoo,Beauty,55,21945.0,31
+P059,Soap Set,Beauty,69,20631.0,37
+P081,Travel Guide,Books,51,20349.0,35
+P054,Body Lotion,Unknown,47,16403.0,30
+P034,Flip Flops,Footwear,45,13455.0,30
+P053,Lip Balm,Beauty,57,11343.0,32
+P096,Keychain,Accessories,63,9387.0,40
